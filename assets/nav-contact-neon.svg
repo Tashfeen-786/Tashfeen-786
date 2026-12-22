@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="704" height="172" viewBox="0 0 176 43">
+ <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset=".54" stop-color="#0c1b2c"/><stop offset="1" stop-color="#080f1b"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#25d7e1"/><stop offset=".55" stop-color="#6be7eb"/><stop offset="1" stop-color="#1689ac"/></linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#bd754c"/><stop offset=".52" stop-color="#f0bb83"/><stop offset="1" stop-color="#df9462"/></linearGradient>
+    <radialGradient id="glowC" cx="10%" cy="50%" r="85%"><stop stop-color="#24d6e1" stop-opacity=".24"/><stop offset="1" stop-color="#24d6e1" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowA" cx="90%" cy="50%" r="85%"><stop stop-color="#e3a06b" stop-opacity=".17"/><stop offset="1" stop-color="#e3a06b" stop-opacity="0"/></radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="11"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+ <rect x="1" y="1" width="174" height="41" rx="10" fill="url(#bg)" stroke="#58b8f4" stroke-opacity=".7" stroke-width="1.4"/>
+ <rect x="2" y="2" width="172" height="39" rx="9" fill="url(#glowC)" opacity=".9"/>
+ <path d="M12 35H164" stroke="#58b8f4" stroke-opacity=".75" stroke-width="1.5"/>
+ <circle cx="18" cy="21" r="3" fill="#58b8f4"/>
+ <text x="96" y="27" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.3" fill="#eaf3fa">CONTACT</text>
+ </svg>
