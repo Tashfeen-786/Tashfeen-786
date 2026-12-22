@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16000" height="7620" viewBox="0 0 1600 762">
+ <defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06101d"/><stop offset=".54" stop-color="#0b1b2b"/><stop offset="1" stop-color="#08101c"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d6e2"/><stop offset=".58" stop-color="#6be5e7"/><stop offset="1" stop-color="#e8a16d"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c2234"/><stop offset=".55" stop-color="#0c1828"/><stop offset="1" stop-color="#121a29"/></linearGradient>
+<radialGradient id="cyan"><stop stop-color="#19d6e5" stop-opacity=".24"/><stop offset="1" stop-color="#19d6e5" stop-opacity="0"/></radialGradient>
+<radialGradient id="copper"><stop stop-color="#e49b66" stop-opacity=".19"/><stop offset="1" stop-color="#e49b66" stop-opacity="0"/></radialGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="12"/></filter><filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+</defs><rect width="1600" height="762" rx="24" fill="url(#bg)"/>
+ <ellipse cx="130" cy="90" rx="430" ry="260" fill="url(#cyan)" filter="url(#glow)"/>
+ <ellipse cx="1510" cy="712" rx="380" ry="280" fill="url(#copper)" filter="url(#glow)"/>
+ <path d="M0 34H1600M0 737H1600" stroke="url(#edge)" stroke-opacity=".35" stroke-width="1.5"/>
+ <path d="M22 0V762M1578 0V762" stroke="#42dce4" stroke-opacity=".12"/>
+ <circle cx="1542" cy="45" r="4" fill="#e5a06b"/><circle cx="1542" cy="45" r="13" fill="#e5a06b" opacity=".18" filter="url(#soft)"/>
+ <circle cx="55" cy="717" r="4" fill="#35d7e1"/><circle cx="55" cy="717" r="13" fill="#35d7e1" opacity=".16" filter="url(#soft)"/><text x="58" y="70" fill="#49dce4" font-size="17" letter-spacing="4" font-family="Inter,Arial">SELECTED WORK / 04 PROJECTS</text>
+ <text x="56" y="133" fill="#f2f7fc" font-size="43" font-weight="750" font-family="Inter,Arial">AI &amp; APPLIED MACHINE LEARNING</text>
+ <rect x="58" y="153" width="340" height="5" rx="2.5" fill="url(#edge)"/><rect x="54" y="180" width="728" height="260" rx="19" fill="url(#card)" stroke="#38d6df" stroke-opacity=".58" stroke-width="1.55"/>
+  <rect x="55" y="198" width="5" height="224" rx="2" fill="#38d6df"/>
+  <text x="86" y="225" fill="#38d6df" font-size="14" letter-spacing="2.2" font-family="Inter,Arial">PROJECT 01</text>
+  <text x="86" y="265" fill="#eff5fb" font-size="24" font-weight="700" font-family="Inter,Arial"><tspan x="86" dy="0">AI-Based Autonomous Navigation System</tspan></text>
+  <text x="86" y="313" fill="#c4d3df" font-size="20" font-family="Inter,Arial"><tspan x="86" dy="0">Browser-based 2D navigation simulation, Python A* path</tspan><tspan x="86" dy="29">planning and optional classical OpenCV image segmentation.</tspan></text><rect x="818" y="180" width="728" height="260" rx="19" fill="url(#card)" stroke="#e0a06b" stroke-opacity=".58" stroke-width="1.55"/>
+  <rect x="819" y="198" width="5" height="224" rx="2" fill="#e0a06b"/>
+  <text x="850" y="225" fill="#e0a06b" font-size="14" letter-spacing="2.2" font-family="Inter,Arial">PROJECT 02</text>
+  <text x="850" y="265" fill="#eff5fb" font-size="24" font-weight="700" font-family="Inter,Arial"><tspan x="850" dy="0">AI-Powered Energy Consumption Forecasting</tspan></text>
+  <text x="850" y="313" fill="#c4d3df" font-size="20" font-family="Inter,Arial"><tspan x="850" dy="0">Household electricity forecasting, chronological model</tspan><tspan x="850" dy="29">evaluation and a Flask-powered dashboard/API.</tspan></text><rect x="54" y="466" width="728" height="260" rx="19" fill="url(#card)" stroke="#38d6df" stroke-opacity=".58" stroke-width="1.55"/>
+  <rect x="55" y="484" width="5" height="224" rx="2" fill="#38d6df"/>
+  <text x="86" y="511" fill="#38d6df" font-size="14" letter-spacing="2.2" font-family="Inter,Arial">PROJECT 03</text>
+  <text x="86" y="551" fill="#eff5fb" font-size="24" font-weight="700" font-family="Inter,Arial"><tspan x="86" dy="0">AI-Powered Medical Image Analysis</tspan></text>
+  <text x="86" y="599" fill="#c4d3df" font-size="20" font-family="Inter,Arial"><tspan x="86" dy="0">Educational chest X-ray classification using CNN and</tspan><tspan x="86" dy="29">MobileNetV2, with Grad-CAM explainability. Not a medical</tspan><tspan x="86" dy="29">diagnostic tool.</tspan></text><rect x="818" y="466" width="728" height="260" rx="19" fill="url(#card)" stroke="#e0a06b" stroke-opacity=".58" stroke-width="1.55"/>
+  <rect x="819" y="484" width="5" height="224" rx="2" fill="#e0a06b"/>
+  <text x="850" y="511" fill="#e0a06b" font-size="14" letter-spacing="2.2" font-family="Inter,Arial">PROJECT 04</text>
+  <text x="850" y="551" fill="#eff5fb" font-size="24" font-weight="700" font-family="Inter,Arial"><tspan x="850" dy="0">AI-Powered Predictive Maintenance for IoT</tspan><tspan x="850" dy="30">Devices</tspan></text>
+  <text x="850" y="629" fill="#c4d3df" font-size="20" font-family="Inter,Arial"><tspan x="850" dy="0">Machine-learning failure prediction, virtual IoT sensor</tspan><tspan x="850" dy="29">simulation, alerting and equipment monitoring.</tspan></text><text x="58" y="740" fill="#84a2b8" font-size="14" letter-spacing="2" font-family="Inter,Arial">REPOSITORY AND LIVE DEMO LINKS ARE LISTED BELOW</text></svg>
