@@ -202,7 +202,7 @@
       </td>
       <td align="center" width="33%">
         <a href="https://www.instagram.com/mohammed1437220/">
-          <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-instagram-neon-v2.png" alt="Follow on Instagram — projects and updates" width="240" height="48" />
+          <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-instagram-neon-v3.png" alt="Follow on Instagram — projects and updates" width="240" height="48" />
         </a>
       </td>
       <td align="center" width="33%">
