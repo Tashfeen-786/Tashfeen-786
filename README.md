@@ -185,14 +185,11 @@
 <p align="center">
   <a href="https://github.com/Tashfeen-786?tab=repositories"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/explore-repositories-green-neon.svg" alt="Explore all GitHub repositories" width="260" /></a>
 </p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/activity-refresh-violet-neon.svg" alt="GitHub activity and language statistics refresh automatically every six hours" width="100%" />
-</p>
 
 <p align="center"><img src="assets/neon-divider.svg" width="100%" alt="Teal and copper neon divider"/></p>
 
 <a id="connect"></a>
-<p align="center"><a href="#connect"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/heading-connect-neon.svg" alt="Connect — professional links" width="100%" /></a></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/heading-connect-neon.svg" alt="Connect — centered violet neon heading" width="100%" /></p>
 
 <p align="center">Connect with me across professional networking, project updates, and open-source work.</p>
 
