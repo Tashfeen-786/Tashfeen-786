@@ -163,13 +163,14 @@ The projects below link to their individual repositories. Where a live demonstra
 ## GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Tashfeen-786&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tashfeen-786&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages"/>
+  <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/output/github-activity.svg" alt="Live GitHub activity statistics and most used programming languages" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Tashfeen-786?tab=repositories"><strong>Explore all repositories →</strong></a>
 </p>
+
+<sub>Activity metrics and language usage are recalculated from GitHub's public API every six hours. Counts can change as GitHub updates its data.</sub>
 
 ## Connect
 
