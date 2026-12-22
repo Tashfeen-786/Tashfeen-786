@@ -163,7 +163,7 @@ The projects below link to their individual repositories. Where a live demonstra
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/output/github-activity.svg" alt="Live GitHub activity statistics and most used programming languages" width="100%" />
+  <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/output/github-activity-live.gif" alt="High-resolution animated live GitHub activity dashboard and language statistics" width="100%" />
 </p>
 
 <p align="center">
