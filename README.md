@@ -252,3 +252,5 @@
 </table>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-footer-neon.svg" alt="Thank you for visiting the multidisciplinary portfolio" width="100%" /></p>
+
+<p align="center"><sub>© 2026 Mohammad Tashfeen · All Rights Reserved · <a href="./LICENSE">View LICENSE</a></sub></p>
