@@ -192,12 +192,26 @@
 
 <p align="center">Connect with me across professional networking, project updates, and open-source work.</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohammad-tashfeen-113603456/"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-linkedin-neon.svg" alt="Connect on LinkedIn" width="240" height="48" /></a>
-  &nbsp;&nbsp;
-  <a href="https://www.instagram.com/mohammed1437220/"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-instagram-neon.svg" alt="Follow on Instagram" width="240" height="48" /></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Tashfeen-786"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-github-neon.svg" alt="Explore GitHub repositories" width="240" height="48" /></a>
-</p>
+<table>
+  <tbody>
+    <tr>
+      <td align="center" width="33%">
+        <a href="https://www.linkedin.com/in/mohammad-tashfeen-113603456/">
+          <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-linkedin-neon.png" alt="Connect on LinkedIn — professional network" width="240" height="48" />
+        </a>
+      </td>
+      <td align="center" width="33%">
+        <a href="https://www.instagram.com/mohammed1437220/">
+          <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-instagram-neon.png" alt="Follow on Instagram — projects and updates" width="240" height="48" />
+        </a>
+      </td>
+      <td align="center" width="33%">
+        <a href="https://github.com/Tashfeen-786">
+          <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-github-neon.png" alt="Explore GitHub — code and repositories" width="240" height="48" />
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-footer-neon.svg" alt="Thank you for visiting the multidisciplinary portfolio" width="100%" /></p>
