@@ -10,9 +10,9 @@ from pathlib import Path
 import cairosvg
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageSequence
 
-WIDTH, HEIGHT = 800, 218
-FRAME_COUNT = 28
-FRAME_DURATION_MS = 130
+WIDTH, HEIGHT = 3200, 872
+FRAME_COUNT = 24
+FRAME_DURATION_MS = 150
 
 
 def glow_layer() -> Image.Image:
@@ -135,7 +135,7 @@ def create_gif(input_path: Path, output_path: Path) -> None:
     frames = [make_frame(base, frame_index) for frame_index in range(FRAME_COUNT)]
 
     # One shared palette prevents color flicker between frames.
-    palette = frames[0].quantize(colors=128, method=Image.Quantize.MEDIANCUT)
+    palette = frames[0].quantize(colors=96, method=Image.Quantize.MEDIANCUT)
     indexed_frames = [
         frame.quantize(palette=palette, dither=Image.Dither.NONE)
         for frame in frames
