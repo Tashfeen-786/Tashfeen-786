@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="320" viewBox="0 0 450 80" role="img" aria-label="EXPLORE ON GITHUB">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#39d98a"/><stop offset=".55" stop-color="#8af5bb"/><stop offset="1" stop-color="#39d98a"/></linearGradient>
+    <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0a241b"/><stop offset="1" stop-color="#08111e"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect x="5" y="5" width="440" height="70" rx="15" fill="#39d98a" opacity=".13" filter="url(#glow)"/>
+  <rect x="2" y="2" width="446" height="76" rx="14" fill="url(#fill)" stroke="url(#edge)" stroke-width="1.8"/>
+  <rect x="4" y="4" width="442" height="72" rx="12" fill="none" stroke="#39d98a" stroke-opacity=".12"/>
+  <path d="M18 64H432" stroke="url(#edge)" stroke-opacity=".48" stroke-width="1"/>
+  <path d="M18 16H22V58H18" fill="none" stroke="#39d98a" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="44.5" cy="36.5" r="19" fill="#39d98a" fill-opacity=".12"/>
+      <path d="M44.5 20C34.5 20 27 27.5 27 37.5c0 7.7 5 14.1 12 16.4.9.2 1.2-.4 1.2-.9v-3.3c-4.9 1.1-5.9-2.1-5.9-2.1-.8-2-2-2.6-2-2.6-1.6-1.1.1-1.1.1-1.1 1.8.1 2.8 1.8 2.8 1.8 1.6 2.7 4.2 1.9 5.2 1.5.2-1.2.7-1.9 1.2-2.3-3.9-.4-8-1.9-8-8.6 0-1.9.7-3.5 1.8-4.7-.2-.4-.8-2.2.2-4.6 0 0 1.5-.5 4.8 1.8a16.7 16.7 0 0 1 8.8 0c3.3-2.3 4.8-1.8 4.8-1.8 1 2.4.4 4.2.2 4.6 1.1 1.2 1.8 2.8 1.8 4.7 0 6.7-4.1 8.2-8 8.6.6.5 1.2 1.5 1.2 3v4.5c0 .5.3 1.1 1.2.9 7-2.3 12-8.7 12-16.4C62 27.5 54.5 20 44.5 20Z" fill="#39d98a" transform="translate(-.5 -.4) scale(1)"/>
+  <text x="83" y="36" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="1.4" fill="#f0f6fb">EXPLORE ON GITHUB</text>
+  <text x="83" y="55" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="700" letter-spacing="2" fill="#8af5bb">CODE & REPOSITORIES</text>
+  <path d="M408 39H427M420 32L427 39L420 46" fill="none" stroke="#8af5bb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="421" cy="19" r="2.3" fill="#8af5bb"/>
+</svg>
