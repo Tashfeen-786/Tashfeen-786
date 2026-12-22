@@ -188,7 +188,7 @@
 <p align="center"><img src="assets/neon-divider.svg" width="100%" alt="Teal and copper neon divider"/></p>
 
 <a id="connect"></a>
-<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/heading-connect-neon.svg" alt="Connect — professional links" width="100%" /></p>
+<p align="center"><a href="#connect"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/heading-connect-neon.svg" alt="Connect — professional links" width="100%" /></a></p>
 
 <p align="center">Connect with me across professional networking, project updates, and open-source work.</p>
 
@@ -202,7 +202,7 @@
       </td>
       <td align="center" width="33%">
         <a href="https://www.instagram.com/mohammed1437220/">
-          <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-instagram-neon.png" alt="Follow on Instagram — projects and updates" width="240" height="48" />
+          <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-instagram-neon-v2.png" alt="Follow on Instagram — projects and updates" width="240" height="48" />
         </a>
       </td>
       <td align="center" width="33%">
