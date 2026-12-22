@@ -1,34 +1,148 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">Mohammad Tashfeen — Technology Portfolio</title>
-  <desc id="desc">A dark navy professional portfolio banner with teal and copper geometric accents.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="436" viewBox="0 0 1600 436" role="img" aria-labelledby="title desc">
+  <title id="title">Mohammad Tashfeen — Personal Project Portfolio</title>
+  <desc id="desc">A cinematic dark navy technology portfolio banner with teal and copper light trails, a glowing glass data cube, and clear portfolio typography.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1220"/>
-      <stop offset="0.55" stop-color="#111b2c"/>
-      <stop offset="1" stop-color="#071018"/>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050d18"/>
+      <stop offset=".46" stop-color="#0b1828"/>
+      <stop offset="1" stop-color="#030b13"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38d6c3"/>
-      <stop offset="1" stop-color="#c88b62"/>
+    <radialGradient id="leftGlow" cx="35%" cy="48%" r="65%">
+      <stop offset="0" stop-color="#17374a" stop-opacity=".42"/>
+      <stop offset=".58" stop-color="#0b1d2e" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#06111d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cubeGlow" cx="54%" cy="55%" r="55%">
+      <stop offset="0" stop-color="#38d6c3" stop-opacity=".26"/>
+      <stop offset=".48" stop-color="#16849a" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#071522" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tealCopper" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#31d9d0"/>
+      <stop offset=".52" stop-color="#e3b17a"/>
+      <stop offset="1" stop-color="#c8794e"/>
     </linearGradient>
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" fill="none" stroke="#9ab0c8" stroke-opacity=".08" stroke-width="1"/>
+    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8af8f3" stop-opacity=".34"/>
+      <stop offset=".5" stop-color="#1b819e" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#f1b77d" stop-opacity=".24"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1caabe" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#0b2436" stop-opacity=".13"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34d7e0" stop-opacity=".2"/>
+      <stop offset=".62" stop-color="#17364a" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#e89c60" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="platform" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#27bccc" stop-opacity=".05"/>
+      <stop offset=".48" stop-color="#49d9d6" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#e5a16b" stop-opacity=".42"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#8db1c4" stroke-opacity=".075" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.6" fill="#4ad5d1" fill-opacity=".22"/>
     </pattern>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="edgeGlow" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="rounded">
+      <rect width="1600" height="436" rx="20"/>
+    </clipPath>
   </defs>
-  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
-  <path d="M810 0H1200V340H970L810 180Z" fill="#14263a" opacity=".65"/>
-  <path d="M930 0L1200 0V270L1080 340H1018L1150 210V70L930 70Z" fill="#1a3443" opacity=".55"/>
-  <path d="M0 280C220 220 355 340 570 268S850 180 1200 240" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".75"/>
-  <path d="M780 40L1130 40L1130 290" fill="none" stroke="#38d6c3" stroke-opacity=".28" stroke-width="2"/>
-  <circle cx="1012" cy="128" r="76" fill="none" stroke="#38d6c3" stroke-opacity=".35" stroke-width="2"/>
-  <circle cx="1012" cy="128" r="48" fill="none" stroke="#c88b62" stroke-opacity=".45" stroke-width="2"/>
-  <circle cx="1012" cy="128" r="8" fill="#38d6c3"/>
-  <circle cx="1080" cy="84" r="5" fill="#c88b62"/>
-  <circle cx="940" cy="184" r="5" fill="#38d6c3"/>
-  <text x="76" y="112" fill="#91a8ba" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="5">PERSONAL PROJECT PORTFOLIO</text>
-  <text x="72" y="178" fill="#f4f7fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="1">MOHAMMAD TASHFEEN</text>
-  <rect x="76" y="207" width="94" height="5" rx="2.5" fill="url(#accent)"/>
-  <text x="76" y="252" fill="#d4e0ea" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">AI  •  Data  •  Analytics  •  Cybersecurity  •  Software  •  Product</text>
-  <text x="76" y="290" fill="#8fa4b7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="2">BUILDING • TESTING • DOCUMENTING • LEARNING</text>
+
+  <g clip-path="url(#rounded)">
+    <rect width="1600" height="436" fill="url(#background)"/>
+    <rect width="1600" height="436" fill="url(#leftGlow)"/>
+    <rect width="1600" height="436" fill="url(#cubeGlow)"/>
+    <rect width="1600" height="436" fill="url(#grid)"/>
+
+    <path d="M0 365C235 278 370 417 620 339S960 256 1215 322 1450 379 1600 300" fill="none" stroke="#1dcbd0" stroke-opacity=".12" stroke-width="30" filter="url(#softGlow)"/>
+    <path d="M0 364C235 278 370 417 620 339S960 256 1215 322 1450 379 1600 300" fill="none" stroke="url(#tealCopper)" stroke-opacity=".72" stroke-width="2.4"/>
+    <path d="M0 390C240 315 398 430 650 364S1050 302 1285 350 1470 384 1600 344" fill="none" stroke="#30cbd2" stroke-opacity=".30" stroke-width="1.3"/>
+    <path d="M0 32C240 86 420 10 610 24" fill="none" stroke="#2ed2d0" stroke-opacity=".22" stroke-width="1.4"/>
+    <path d="M980 0H1600V436H1410L1515 318V95L980 95Z" fill="#10243a" opacity=".26"/>
+    <path d="M1060 0H1195V436H1060Z" fill="#112b40" opacity=".11"/>
+
+    <!-- subtle illuminated circuit traces -->
+    <g fill="none" stroke="#36c9d1" stroke-opacity=".28" stroke-width="1.5">
+      <path d="M1045 60H1124V94H1162"/>
+      <path d="M1494 90H1550V146"/>
+      <path d="M1500 300H1562V338H1600"/>
+      <path d="M1095 345H1160V372H1220"/>
+      <path d="M1428 38H1480V70"/>
+    </g>
+    <g fill="#45d8d0">
+      <circle cx="1124" cy="60" r="3.2" opacity=".82"/>
+      <circle cx="1162" cy="94" r="3.2" opacity=".72"/>
+      <circle cx="1550" cy="146" r="3.2" opacity=".72"/>
+      <circle cx="1562" cy="338" r="3.2" opacity=".68"/>
+    </g>
+    <g fill="#d99a67">
+      <circle cx="1480" cy="70" r="3.2" opacity=".86"/>
+      <circle cx="1220" cy="372" r="3" opacity=".72"/>
+    </g>
+
+    <!-- copper/teal orbital light trails behind the cube -->
+    <ellipse cx="1335" cy="236" rx="287" ry="112" transform="rotate(-10 1335 236)" fill="none" stroke="#2dd4d0" stroke-opacity=".13" stroke-width="18" filter="url(#softGlow)"/>
+    <ellipse cx="1335" cy="236" rx="287" ry="112" transform="rotate(-10 1335 236)" fill="none" stroke="url(#tealCopper)" stroke-opacity=".78" stroke-width="2.3"/>
+    <path d="M1087 281C1195 207 1358 157 1532 189" fill="none" stroke="#e1a06a" stroke-opacity=".58" stroke-width="2"/>
+    <path d="M1110 326C1223 370 1431 351 1556 270" fill="none" stroke="#2bd2d0" stroke-opacity=".56" stroke-width="2"/>
+
+    <!-- platform: layered luminous processor rings -->
+    <ellipse cx="1327" cy="334" rx="190" ry="44" fill="#071522" stroke="#1d8c9b" stroke-opacity=".7" stroke-width="2"/>
+    <ellipse cx="1327" cy="329" rx="164" ry="31" fill="#0b1e2c" stroke="url(#platform)" stroke-width="3"/>
+    <ellipse cx="1327" cy="324" rx="133" ry="21" fill="none" stroke="#37d5d1" stroke-opacity=".65" stroke-width="2"/>
+    <ellipse cx="1327" cy="322" rx="107" ry="14" fill="none" stroke="#d99a67" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M1145 334L1192 350H1463L1509 333" fill="none" stroke="#2dcbd1" stroke-opacity=".4" stroke-width="2"/>
+    <ellipse cx="1327" cy="342" rx="145" ry="12" fill="#2bd2d0" opacity=".18" filter="url(#softGlow)"/>
+
+    <!-- glass data cube -->
+    <g filter="url(#edgeGlow)">
+      <polygon points="1325,70 1453,130 1325,192 1197,130" fill="url(#cubeTop)" stroke="#70e9e5" stroke-width="2.5"/>
+      <polygon points="1197,130 1325,192 1325,322 1197,261" fill="url(#cubeLeft)" stroke="#3ed5d4" stroke-width="2.4"/>
+      <polygon points="1453,130 1325,192 1325,322 1453,261" fill="url(#cubeRight)" stroke="#55dce0" stroke-width="2.4"/>
+      <path d="M1325 70V192M1197 130L1325 70L1453 130M1197 130L1325 192L1453 130" fill="none" stroke="#a5fbf5" stroke-opacity=".72" stroke-width="1.8"/>
+      <path d="M1224 143L1325 191L1426 143V246L1325 295L1224 246Z" fill="none" stroke="#53d7db" stroke-opacity=".34" stroke-width="1.2"/>
+      <path d="M1251 157L1325 193L1399 157V230L1325 267L1251 230Z" fill="none" stroke="#d8a06d" stroke-opacity=".38" stroke-width="1.2"/>
+      <path d="M1325 192V322M1197 130V261L1325 322L1453 261V130" fill="none" stroke="#8ef5ee" stroke-opacity=".55" stroke-width="1.3"/>
+      <path d="M1325 192L1374 217V292" fill="none" stroke="#e7a56d" stroke-opacity=".62" stroke-width="2"/>
+      <path d="M1325 192L1274 216V292" fill="none" stroke="#40d9de" stroke-opacity=".62" stroke-width="2"/>
+    </g>
+
+    <!-- cube light core and suspended particles -->
+    <ellipse cx="1325" cy="292" rx="68" ry="18" fill="#f2aa70" opacity=".22" filter="url(#softGlow)"/>
+    <path d="M1325 193V311" stroke="#e9a56b" stroke-opacity=".78" stroke-width="2.4" filter="url(#edgeGlow)"/>
+    <circle cx="1325" cy="311" r="5" fill="#ffc18a"/>
+    <g fill="#55e5dd">
+      <circle cx="1159" cy="178" r="3" opacity=".72"/>
+      <circle cx="1496" cy="119" r="3" opacity=".82"/>
+      <circle cx="1515" cy="290" r="3.2" opacity=".75"/>
+      <circle cx="1169" cy="304" r="2.5" opacity=".68"/>
+      <circle cx="1408" cy="57" r="2.8" opacity=".74"/>
+      <circle cx="1265" cy="53" r="2.2" opacity=".54"/>
+    </g>
+    <g fill="#e5a06b">
+      <circle cx="1470" cy="83" r="3.3" opacity=".9"/>
+      <circle cx="1190" cy="352" r="2.8" opacity=".82"/>
+      <circle cx="1538" cy="216" r="2.3" opacity=".86"/>
+    </g>
+
+    <!-- typography -->
+    <text x="82" y="93" fill="#a7bac9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" letter-spacing="7">PERSONAL PROJECT PORTFOLIO</text>
+    <text x="78" y="174" fill="#f5f8fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="66" font-weight="750" letter-spacing="1.1">MOHAMMAD TASHFEEN</text>
+    <rect x="82" y="202" width="350" height="5" rx="2.5" fill="url(#tealCopper)"/>
+    <rect x="82" y="202" width="350" height="11" rx="5.5" fill="#37d5d0" opacity=".12" filter="url(#softGlow)"/>
+    <text x="82" y="266" fill="#e5edf4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="29" font-weight="500">AI <tspan fill="#35d5d1">•</tspan> Data <tspan fill="#35d5d1">•</tspan> Analytics <tspan fill="#35d5d1">•</tspan> Cybersecurity <tspan fill="#35d5d1">•</tspan> Software <tspan fill="#35d5d1">•</tspan> Product</text>
+    <text x="82" y="329" fill="#9db0c0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" letter-spacing="4">BUILDING <tspan fill="#38d6c3">•</tspan> TESTING <tspan fill="#38d6c3">•</tspan> DOCUMENTING <tspan fill="#38d6c3">•</tspan> LEARNING</text>
+
+    <path d="M0 432H1600" stroke="#2bc8cb" stroke-opacity=".55" stroke-width="3"/>
+    <path d="M0 432H830" stroke="url(#tealCopper)" stroke-width="3"/>
+  </g>
 </svg>
