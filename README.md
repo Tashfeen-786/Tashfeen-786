@@ -39,162 +39,78 @@
 
 ## About
 
-I build practical, portfolio-driven projects that explore how technology, data and structured problem-solving can address real-world use cases. My work spans applied AI and machine learning, data analysis, dashboards, defensive cybersecurity, software applications, product strategy and business analytics.
-
-My approach is straightforward: define the problem, build the workflow, document the implementation, and communicate results and limitations clearly. This is a growing, multidisciplinary portfolio—not a profile limited to one technology or job title.
-
-<p align="center"><img src="assets/neon-divider.svg" width="100%" alt="Teal and copper neon divider"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/about-glow-panel.svg" alt="About panel with practical portfolio introduction, dark navy background and teal and copper neon glow." width="100%" /></p>
 
 ## Areas of Work
 
-<table>
-  <tbody>
-    <tr>
-      <td width="50%" valign="top" bgcolor="#0b1523">
-        <h3>🤖 AI & Applied Machine Learning</h3>
-        Predictive models, computer vision, forecasting, autonomous-navigation simulations and intelligent monitoring workflows.
-      </td>
-      <td width="50%" valign="top" bgcolor="#0b1523">
-        <h3>📊 Data Science & Analytics</h3>
-        Data preparation, exploratory analysis, statistical methods, forecasting, dashboards and reporting.
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top" bgcolor="#0b1523">
-        <h3>🛡️ Cybersecurity & Privacy</h3>
-        Defensive security tools, threat analysis, intrusion detection simulations, phishing awareness and privacy risk assessment.
-      </td>
-      <td width="50%" valign="top" bgcolor="#0b1523">
-        <h3>💡 Product & Business Analytics</h3>
-        Customer feedback, competitive research, product prioritization, pricing simulations, go-to-market planning and roadmaps.
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top" bgcolor="#0b1523">
-        <h3>💻 Software & Web Applications</h3>
-        Interactive applications, dashboards, APIs, data-backed workflows and full-stack project prototypes.
-      </td>
-      <td width="50%" valign="top" bgcolor="#0b1523">
-        <h3>🔗 Blockchain & Smart Contracts</h3>
-        Educational smart-contract workflows and decentralized escrow concepts.
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<p align="center"><img src="assets/neon-divider.svg" width="100%" alt="Teal and copper neon divider"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/areas-of-work-glow.svg" alt="Six glowing areas-of-work cards covering AI, data science, cybersecurity, product analytics, software and blockchain." width="100%" /></p>
 
 ## Selected Projects
 
-Explore the project categories below. Each project links to its repository; live demonstrations are linked where available. Some free hosted demos may need a short wake-up period after inactivity.
+Explore the project categories below. Each project links to its individual repository; live demonstrations are linked where available. Some free hosted demos may need a short wake-up period after inactivity.
 
-### 🤖 AI & Applied Machine Learning
-<table><tbody><tr><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/AI-Based-Autonomous-Navigation-System">AI-Based Autonomous Navigation System</a></h3>
-    <p>Browser-based 2D navigation simulation, Python A* path planning and optional classical OpenCV image segmentation.</p>
-    <p><a href="https://github.com/Tashfeen-786/AI-Based-Autonomous-Navigation-System">Repository ↗</a> &nbsp;·&nbsp; <a href="https://ai-based-autonomous-navigation-system-jt5v.onrender.com">Live demo ↗</a></p>
-  </td><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/AI-Powered-Energy-Consumption-Forecasting">AI-Powered Energy Consumption Forecasting</a></h3>
-    <p>Household electricity forecasting, chronological model evaluation and a Flask-powered dashboard/API.</p>
-    <p><a href="https://github.com/Tashfeen-786/AI-Powered-Energy-Consumption-Forecasting">Repository ↗</a> &nbsp;·&nbsp; <a href="https://ai-powered-energy-consumption-forecasting-bgvm.onrender.com">Live demo ↗</a></p>
-  </td></tr>
-<tr><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/AI-Powered-Medical-Image-Analysis">AI-Powered Medical Image Analysis</a></h3>
-    <p>Educational chest X-ray classification using CNN and MobileNetV2, with Grad-CAM explainability. Not a medical diagnostic tool.</p>
-    <p><a href="https://github.com/Tashfeen-786/AI-Powered-Medical-Image-Analysis">Repository ↗</a> &nbsp;·&nbsp; <a href="https://ai-powered-medical-image-analysis-vt5n.onrender.com">Live demo ↗</a></p>
-  </td><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/AI-Powered-Predictive-Maintenance-for-IoT-Devices">AI-Powered Predictive Maintenance for IoT Devices</a></h3>
-    <p>Machine-learning failure prediction, virtual IoT sensor simulation, alerting and equipment monitoring.</p>
-    <p><a href="https://github.com/Tashfeen-786/AI-Powered-Predictive-Maintenance-for-IoT-Devices">Repository ↗</a> &nbsp;·&nbsp; <a href="https://ai-powered-predictive-maintenance-for.onrender.com">Live demo ↗</a></p>
-  </td></tr></tbody></table>
+### AI & Applied Machine Learning
 
-### 📊 Data Science & Analytics
-<table><tbody><tr><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/Retail-Sales-Forecasting-Inventory-Optimization">Retail Sales Forecasting & Inventory Optimization</a></h3>
-    <p>Retail demand forecasting, sales analysis and inventory planning.</p>
-    <p><a href="https://github.com/Tashfeen-786/Retail-Sales-Forecasting-Inventory-Optimization">Repository ↗</a> &nbsp;·&nbsp; <a href="https://retail-sales-forecasting-inventory-dwhq.onrender.com">Live demo ↗</a></p>
-  </td><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/Climate-Trend-Analyzer">Climate Trend Analyzer</a></h3>
-    <p>Climate data exploration, trend analysis, anomaly detection and forecasting.</p>
-    <p><a href="https://github.com/Tashfeen-786/Climate-Trend-Analyzer">Repository ↗</a> &nbsp;·&nbsp; <a href="https://climate-trend-analyzer-nitz.onrender.com">Live demo ↗</a></p>
-  </td></tr>
-<tr><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/Employee-Performance-Predictor">Employee Performance Predictor</a></h3>
-    <p>People analytics using a synthetic employee dataset, performance prediction, explainability and fairness review.</p>
-    <p><a href="https://github.com/Tashfeen-786/Employee-Performance-Predictor">Repository ↗</a> &nbsp;·&nbsp; <a href="https://employee-performance-predictor-uleh.onrender.com">Live demo ↗</a></p>
-  </td><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/Expense-Tracker-App">Expense Tracker App</a></h3>
-    <p>Personal expense tracking and financial data presentation.</p>
-    <p><a href="https://github.com/Tashfeen-786/Expense-Tracker-App">Repository ↗</a> &nbsp;·&nbsp; <a href="https://expense-tracker-app-0te8.onrender.com">Live demo ↗</a></p>
-  </td></tr>
-<tr><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/Poll-Results-Visualizer">Poll Results Visualizer</a></h3>
-    <p>Survey and poll data validation, six question types, statistical analysis, visualizations and reports.</p>
-    <p><a href="https://github.com/Tashfeen-786/Poll-Results-Visualizer">Repository ↗</a> &nbsp;·&nbsp; <a href="https://poll-results-visualizer-dtwz.onrender.com">Live demo ↗</a></p>
-  </td><td width="50%" valign="top"></td></tr></tbody></table>
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/projects-ai-glow.svg" alt="AI &amp; Applied Machine Learning project cards with dark navy panels and teal/copper neon glow." width="100%" /></p>
 
-### 🛡️ Cybersecurity & Privacy
-<table><tbody><tr><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/AI-Powered-Cybersecurity-Threat-Detection">AI-Powered Cybersecurity Threat Detection</a></h3>
-    <p>Defensive network-flow classification, anomaly scoring, explainable triage and alert investigation workflows.</p>
-    <p><a href="https://github.com/Tashfeen-786/AI-Powered-Cybersecurity-Threat-Detection">Repository ↗</a> &nbsp;·&nbsp; <a href="https://ai-powered-cybersecurity-threat-detection-ikpn.onrender.com">Live demo ↗</a></p>
-  </td><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/Network-Intrusion-Detection-System-Simulation">Network Intrusion Detection System Simulation</a></h3>
-    <p>Safe synthetic network-flow generation, hybrid detection logic, risk scoring and SOC-style incident review.</p>
-    <p><a href="https://github.com/Tashfeen-786/Network-Intrusion-Detection-System-Simulation">Repository ↗</a></p>
-  </td></tr>
-<tr><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/Phishing-Email-Detection-Awareness-Dashboard">Phishing Email Detection & Awareness Dashboard</a></h3>
-    <p>Offline phishing-indicator analysis, rule explanations and awareness guidance.</p>
-    <p><a href="https://github.com/Tashfeen-786/Phishing-Email-Detection-Awareness-Dashboard">Repository ↗</a></p>
-  </td><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/Cybersecurity-Awareness-Threat-Intelligence-Dashboard">Cybersecurity Awareness & Threat Intelligence Dashboard</a></h3>
-    <p>Defensive threat-intelligence analysis and security-awareness training using synthetic indicators.</p>
-    <p><a href="https://github.com/Tashfeen-786/Cybersecurity-Awareness-Threat-Intelligence-Dashboard">Repository ↗</a></p>
-  </td></tr>
-<tr><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/Password-Strength-Analyzer-Security-Tool">Password Strength Analyzer & Security Suggestion Tool</a></h3>
-    <p>Privacy-first password-strength evaluation and actionable security suggestions without storing passwords.</p>
-    <p><a href="https://github.com/Tashfeen-786/Password-Strength-Analyzer-Security-Tool">Repository ↗</a></p>
-  </td><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/Social-Media-Privacy-Risk-Assessment">Social Media Privacy Risk Assessment Framework</a></h3>
-    <p>Explainable privacy-risk scoring, exposure assessment and recommendations using synthetic or self-reported data.</p>
-    <p><a href="https://github.com/Tashfeen-786/Social-Media-Privacy-Risk-Assessment">Repository ↗</a></p>
-  </td></tr></tbody></table>
+**AI-Based Autonomous Navigation System** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/AI-Based-Autonomous-Navigation-System) &nbsp;·&nbsp; [Live demo ↗](https://ai-based-autonomous-navigation-system-jt5v.onrender.com)
 
-### 💡 Product, Business & Strategy Analytics
-<table><tbody><tr><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/customer-feedback-roadmap-dashboard">Customer Feedback & Product Roadmap Alignment Dashboard</a></h3>
-    <p>Customer feedback categorization, sentiment/CSAT/NPS analysis, feature prioritization and roadmap alignment in Excel.</p>
-    <p><a href="https://github.com/Tashfeen-786/customer-feedback-roadmap-dashboard">Repository ↗</a></p>
-  </td><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/competitive-product-benchmarking">Competitive Product Benchmarking & Gap Analysis Tool</a></h3>
-    <p>Synthetic SaaS competitor benchmarking, feature gaps, positioning and opportunity analysis.</p>
-    <p><a href="https://github.com/Tashfeen-786/competitive-product-benchmarking">Repository ↗</a></p>
-  </td></tr>
-<tr><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/go-to-market-strategy-planner">Go-To-Market Strategy Planner</a></h3>
-    <p>Market and customer planning, positioning, channels, launch readiness, funnel and revenue scenarios.</p>
-    <p><a href="https://github.com/Tashfeen-786/go-to-market-strategy-planner">Repository ↗</a></p>
-  </td><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/product-pricing-optimization-simulator">Product Pricing Optimization Simulator</a></h3>
-    <p>Scenario-based pricing, demand, revenue, margin, churn and unit-economics analysis.</p>
-    <p><a href="https://github.com/Tashfeen-786/product-pricing-optimization-simulator">Repository ↗</a></p>
-  </td></tr>
-<tr><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/ai-product-feature-prioritization">AI-Powered Product Feature Prioritization Framework</a></h3>
-    <p>Product backlog prioritization using RICE, MoSCoW, Kano, weighted scoring and human-reviewed AI assistance.</p>
-    <p><a href="https://github.com/Tashfeen-786/ai-product-feature-prioritization">Repository ↗</a></p>
-  </td><td width="50%" valign="top"></td></tr></tbody></table>
+**AI-Powered Energy Consumption Forecasting** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/AI-Powered-Energy-Consumption-Forecasting) &nbsp;·&nbsp; [Live demo ↗](https://ai-powered-energy-consumption-forecasting-bgvm.onrender.com)
 
-### 🔗 Blockchain & Smart Contracts
-<table><tbody><tr><td width="50%" valign="top" bgcolor="#0b1523">
-    <h3><a href="https://github.com/Tashfeen-786/Smart-Contract-Freelance-Escrow">Smart Contract-Based Freelance Payment Escrow</a></h3>
-    <p>Educational milestone-based escrow using Solidity, Hardhat and a React/Ethers.js interface.</p>
-    <p><a href="https://github.com/Tashfeen-786/Smart-Contract-Freelance-Escrow">Repository ↗</a></p>
-  </td><td width="50%" valign="top"></td></tr></tbody></table>
+**AI-Powered Medical Image Analysis** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/AI-Powered-Medical-Image-Analysis) &nbsp;·&nbsp; [Live demo ↗](https://ai-powered-medical-image-analysis-vt5n.onrender.com)
 
-<p align="center"><img src="assets/neon-divider.svg" width="100%" alt="Teal and copper neon divider"/></p>
+**AI-Powered Predictive Maintenance for IoT Devices** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/AI-Powered-Predictive-Maintenance-for-IoT-Devices) &nbsp;·&nbsp; [Live demo ↗](https://ai-powered-predictive-maintenance-for.onrender.com)
+
+### Data Science & Analytics
+
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/projects-data-glow.svg" alt="Data Science &amp; Analytics project cards with dark navy panels and teal/copper neon glow." width="100%" /></p>
+
+**Retail Sales Forecasting & Inventory Optimization** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Retail-Sales-Forecasting-Inventory-Optimization) &nbsp;·&nbsp; [Live demo ↗](https://retail-sales-forecasting-inventory-dwhq.onrender.com)
+
+**Climate Trend Analyzer** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Climate-Trend-Analyzer) &nbsp;·&nbsp; [Live demo ↗](https://climate-trend-analyzer-nitz.onrender.com)
+
+**Employee Performance Predictor** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Employee-Performance-Predictor) &nbsp;·&nbsp; [Live demo ↗](https://employee-performance-predictor-uleh.onrender.com)
+
+**Expense Tracker App** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Expense-Tracker-App) &nbsp;·&nbsp; [Live demo ↗](https://expense-tracker-app-0te8.onrender.com)
+
+**Poll Results Visualizer** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Poll-Results-Visualizer) &nbsp;·&nbsp; [Live demo ↗](https://poll-results-visualizer-dtwz.onrender.com)
+
+### Cybersecurity & Privacy
+
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/projects-cyber-glow.svg" alt="Cybersecurity &amp; Privacy project cards with dark navy panels and teal/copper neon glow." width="100%" /></p>
+
+**AI-Powered Cybersecurity Threat Detection** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/AI-Powered-Cybersecurity-Threat-Detection) &nbsp;·&nbsp; [Live demo ↗](https://ai-powered-cybersecurity-threat-detection-ikpn.onrender.com)
+
+**Network Intrusion Detection System Simulation** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Network-Intrusion-Detection-System-Simulation)
+
+**Phishing Email Detection & Awareness Dashboard** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Phishing-Email-Detection-Awareness-Dashboard)
+
+**Cybersecurity Awareness & Threat Intelligence Dashboard** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Cybersecurity-Awareness-Threat-Intelligence-Dashboard)
+
+**Password Strength Analyzer & Security Suggestion Tool** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Password-Strength-Analyzer-Security-Tool)
+
+**Social Media Privacy Risk Assessment Framework** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Social-Media-Privacy-Risk-Assessment)
+
+### Product, Business & Strategy Analytics
+
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/projects-product-glow.svg" alt="Product, Business &amp; Strategy Analytics project cards with dark navy panels and teal/copper neon glow." width="100%" /></p>
+
+**Customer Feedback & Product Roadmap Alignment Dashboard** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/customer-feedback-roadmap-dashboard)
+
+**Competitive Product Benchmarking & Gap Analysis Tool** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/competitive-product-benchmarking)
+
+**Go-To-Market Strategy Planner** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/go-to-market-strategy-planner)
+
+**Product Pricing Optimization Simulator** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/product-pricing-optimization-simulator)
+
+**AI-Powered Product Feature Prioritization Framework** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/ai-product-feature-prioritization)
+
+### Blockchain & Smart Contracts
+
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/projects-blockchain-glow.svg" alt="Blockchain &amp; Smart Contracts project cards with dark navy panels and teal/copper neon glow." width="100%" /></p>
+
+**Smart Contract-Based Freelance Payment Escrow** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Smart-Contract-Freelance-Escrow)
+
 
 ## Technology Stack
 
