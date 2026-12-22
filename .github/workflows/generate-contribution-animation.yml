@@ -16,6 +16,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
       - name: Generate animated contribution grid
         uses: Platane/snk@v3
         with:
