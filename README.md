@@ -122,6 +122,42 @@
 <p><a href="https://github.com/Tashfeen-786/Smart-Contract-Freelance-Escrow"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-green-neon.svg" alt="Repository for Smart Contract-Based Freelance Payment Escrow" height="36" /></a></p>
 
 
+<a id="popular-repositories"></a>
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/featured-repositories-heading.svg" alt="Popular Repositories — six curated public GitHub projects" width="100%" /></p>
+
+<p align="center"><sub>A curated selection across product management, analytics, go-to-market strategy, pricing and blockchain development. Select any card to open its public repository.</sub></p>
+
+<table>
+<tbody>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Tashfeen-786/ai-product-feature-prioritization"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/popular-repository-01-ai-product-feature-prioritization.svg" alt="AI-Powered Product Feature Prioritization Framework — A non-coding Product Management framework combining customer impact, business value, effort and risk with weighted scoring, RICE, MoSCoW, Kano and AI-assisted analysis. Final priorities remain human-reviewed. — Public GitHub repository" width="100%" /></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Tashfeen-786/customer-feedback-roadmap-dashboard"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/popular-repository-02-customer-feedback-roadmap-dashboard.svg" alt="Customer Feedback &amp; Product Roadmap Alignment Dashboard — An Excel analytics dashboard covering feedback categories, sentiment, CSAT, NPS, pain points, feature ranking, impact versus effort and a Now / Next / Later roadmap. — Public GitHub repository" width="100%" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Tashfeen-786/competitive-product-benchmarking"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/popular-repository-03-competitive-product-benchmarking.svg" alt="Competitive Product Benchmarking &amp; Gap Analysis Tool — A non-coding competitive-intelligence project benchmarking a synthetic SaaS product against five competitors across feature coverage, pricing, ratings, gaps and opportunities. — Public GitHub repository" width="100%" /></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Tashfeen-786/go-to-market-strategy-planner"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/popular-repository-04-go-to-market-strategy-planner.svg" alt="Go-To-Market Strategy Planner for New Product Launch — An Excel and Power BI-ready planning system for customer segments, positioning, channels, pricing, launch budget, funnel and revenue scenarios, readiness risks and a 30–60–90 day launch roadmap. — Public GitHub repository" width="100%" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Tashfeen-786/product-pricing-optimization-simulator"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/popular-repository-05-product-pricing-optimization-simulator.svg" alt="Product Pricing Optimization Simulator — A no-code pricing and revenue analytics simulator exploring price sensitivity, demand, conversion, revenue, gross profit, margin, churn, customer lifetime value and unit economics. — Public GitHub repository" width="100%" /></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Tashfeen-786/Smart-Contract-Freelance-Escrow"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/popular-repository-06-smart-contract-freelance-escrow.svg" alt="Smart Contract-Based Freelance Payment Escrow — An educational milestone-based escrow prototype using Solidity, Hardhat, Remix VM and a React / Ethers.js frontend, demonstrating funding, approvals, payment release, refunds and dispute flows. — Public GitHub repository" width="100%" /></a>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p align="center"><img src="assets/neon-divider.svg" alt="Teal and copper neon divider" width="100%" /></p>
+
 <a id="technology-stack"></a>
 <p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/heading-technology-stack-neon.svg" alt="Technology Stack neon section heading" width="100%" /></p>
 
