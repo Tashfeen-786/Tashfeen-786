@@ -23,6 +23,15 @@ jobs:
           outputs: |
             dist/github-contribution-snake.gif?color_snake=%2338d6c3&color_dots=%230b1220,%231c3442,%231c746e,%2338d6c3,%23c88b62&color_background=%230b1220
 
+      - name: Install animation styling dependency
+        run: python -m pip install --disable-pip-version-check Pillow
+
+      - name: Add cinematic motion treatment
+        run: |
+          python .github/scripts/style_contribution_animation.py \
+            --input dist/github-contribution-snake.gif \
+            --output dist/profile-live-visual.gif
+
       - name: Publish animation to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
