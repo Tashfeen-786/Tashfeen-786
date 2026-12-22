@@ -1,19 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="320" viewBox="0 0 450 80" role="img" aria-label="FOLLOW ON INSTAGRAM">
-  <defs>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ff6988"/><stop offset=".55" stop-color="#e9a16d"/><stop offset="1" stop-color="#ff6988"/></linearGradient>
-    <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#281425"/><stop offset="1" stop-color="#08111e"/></linearGradient>
-    <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
-  </defs>
-  <rect x="5" y="5" width="440" height="70" rx="15" fill="#ff6988" opacity=".13" filter="url(#glow)"/>
-  <rect x="2" y="2" width="446" height="76" rx="14" fill="url(#fill)" stroke="url(#edge)" stroke-width="1.8"/>
-  <rect x="4" y="4" width="442" height="72" rx="12" fill="none" stroke="#ff6988" stroke-opacity=".12"/>
-  <path d="M18 64H432" stroke="url(#edge)" stroke-opacity=".48" stroke-width="1"/>
-  <path d="M18 16H22V58H18" fill="none" stroke="#ff6988" stroke-width="2.5" stroke-linecap="round"/>
-  <rect x="27" y="19" width="35" height="35" rx="10" fill="none" stroke="#ff6988" stroke-width="2.7"/>
-      <circle cx="44.5" cy="36.5" r="8" fill="none" stroke="#ff6988" stroke-width="2.4"/>
-      <circle cx="55" cy="26.5" r="2.4" fill="#e9a16d"/>
-  <text x="83" y="36" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="1.4" fill="#f0f6fb">FOLLOW ON INSTAGRAM</text>
-  <text x="83" y="55" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="700" letter-spacing="2" fill="#e9a16d">PROJECTS & UPDATES</text>
-  <path d="M408 39H427M420 32L427 39L420 46" fill="none" stroke="#e9a16d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="421" cy="19" r="2.3" fill="#e9a16d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="144" viewBox="0 0 360 72" role="img" aria-label="Follow on Instagram">
+<defs>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f05b91"/><stop offset=".52" stop-color="#ffc078"/><stop offset="1" stop-color="#d94e91"/></linearGradient>
+ <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#32182a"/><stop offset="1" stop-color="#15101d"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="358" height="70" rx="13" fill="url(#fill)" stroke="url(#edge)" stroke-width="1.6"/>
+<path d="M14 55H346" stroke="#ee8a9e" stroke-opacity=".30"/>
+<rect x="18" y="18" width="36" height="36" rx="10" fill="none" stroke="#ff8eb0" stroke-width="2.4"/>
+<circle cx="36" cy="36" r="8.5" fill="none" stroke="#ffba86" stroke-width="2.2"/>
+<circle cx="47" cy="25" r="2.5" fill="#ffba86"/>
+<text x="70" y="32" font-family="Arial,sans-serif" font-size="15" font-weight="800" letter-spacing="1" fill="#fff1f5">INSTAGRAM</text>
+<text x="70" y="49" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1.5" fill="#ffb1a3">PROJECTS AND UPDATES</text>
+<path d="M328 36H343M337 30L343 36L337 42" fill="none" stroke="#ffc078" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
