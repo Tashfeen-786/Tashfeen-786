@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16000" height="10480" viewBox="0 0 1600 1048">
+ <defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06101d"/><stop offset=".54" stop-color="#0b1b2b"/><stop offset="1" stop-color="#08101c"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d6e2"/><stop offset=".58" stop-color="#6be5e7"/><stop offset="1" stop-color="#e8a16d"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c2234"/><stop offset=".55" stop-color="#0c1828"/><stop offset="1" stop-color="#121a29"/></linearGradient>
+<radialGradient id="cyan"><stop stop-color="#19d6e5" stop-opacity=".24"/><stop offset="1" stop-color="#19d6e5" stop-opacity="0"/></radialGradient>
+<radialGradient id="copper"><stop stop-color="#e49b66" stop-opacity=".19"/><stop offset="1" stop-color="#e49b66" stop-opacity="0"/></radialGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="12"/></filter><filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+</defs><rect width="1600" height="1048" rx="24" fill="url(#bg)"/>
+ <ellipse cx="130" cy="90" rx="430" ry="260" fill="url(#cyan)" filter="url(#glow)"/>
+ <ellipse cx="1510" cy="998" rx="380" ry="280" fill="url(#copper)" filter="url(#glow)"/>
+ <path d="M0 34H1600M0 1023H1600" stroke="url(#edge)" stroke-opacity=".35" stroke-width="1.5"/>
+ <path d="M22 0V1048M1578 0V1048" stroke="#42dce4" stroke-opacity=".12"/>
+ <circle cx="1542" cy="45" r="4" fill="#e5a06b"/><circle cx="1542" cy="45" r="13" fill="#e5a06b" opacity=".18" filter="url(#soft)"/>
+ <circle cx="55" cy="1003" r="4" fill="#35d7e1"/><circle cx="55" cy="1003" r="13" fill="#35d7e1" opacity=".16" filter="url(#soft)"/><text x="58" y="70" fill="#49dce4" font-size="17" letter-spacing="4" font-family="Inter,Arial">SELECTED WORK / 05 PROJECTS</text>
+ <text x="56" y="133" fill="#f2f7fc" font-size="43" font-weight="750" font-family="Inter,Arial">PRODUCT, BUSINESS &amp; STRATEGY ANALYTICS</text>
+ <rect x="58" y="153" width="340" height="5" rx="2.5" fill="url(#edge)"/><rect x="54" y="180" width="728" height="260" rx="19" fill="url(#card)" stroke="#38d6df" stroke-opacity=".58" stroke-width="1.55"/>
+  <rect x="55" y="198" width="5" height="224" rx="2" fill="#38d6df"/>
+  <text x="86" y="225" fill="#38d6df" font-size="14" letter-spacing="2.2" font-family="Inter,Arial">PROJECT 01</text>
+  <text x="86" y="265" fill="#eff5fb" font-size="24" font-weight="700" font-family="Inter,Arial"><tspan x="86" dy="0">Customer Feedback &amp; Product Roadmap Alignment</tspan><tspan x="86" dy="30">Dashboard</tspan></text>
+  <text x="86" y="343" fill="#c4d3df" font-size="20" font-family="Inter,Arial"><tspan x="86" dy="0">Customer feedback categorization, sentiment/CSAT/NPS</tspan><tspan x="86" dy="29">analysis, feature prioritization and roadmap alignment in</tspan><tspan x="86" dy="29">Excel.</tspan></text><rect x="818" y="180" width="728" height="260" rx="19" fill="url(#card)" stroke="#e0a06b" stroke-opacity=".58" stroke-width="1.55"/>
+  <rect x="819" y="198" width="5" height="224" rx="2" fill="#e0a06b"/>
+  <text x="850" y="225" fill="#e0a06b" font-size="14" letter-spacing="2.2" font-family="Inter,Arial">PROJECT 02</text>
+  <text x="850" y="265" fill="#eff5fb" font-size="24" font-weight="700" font-family="Inter,Arial"><tspan x="850" dy="0">Competitive Product Benchmarking &amp; Gap</tspan><tspan x="850" dy="30">Analysis Tool</tspan></text>
+  <text x="850" y="343" fill="#c4d3df" font-size="20" font-family="Inter,Arial"><tspan x="850" dy="0">Synthetic SaaS competitor benchmarking, feature gaps,</tspan><tspan x="850" dy="29">positioning and opportunity analysis.</tspan></text><rect x="54" y="466" width="728" height="260" rx="19" fill="url(#card)" stroke="#38d6df" stroke-opacity=".58" stroke-width="1.55"/>
+  <rect x="55" y="484" width="5" height="224" rx="2" fill="#38d6df"/>
+  <text x="86" y="511" fill="#38d6df" font-size="14" letter-spacing="2.2" font-family="Inter,Arial">PROJECT 03</text>
+  <text x="86" y="551" fill="#eff5fb" font-size="24" font-weight="700" font-family="Inter,Arial"><tspan x="86" dy="0">Go-To-Market Strategy Planner</tspan></text>
+  <text x="86" y="599" fill="#c4d3df" font-size="20" font-family="Inter,Arial"><tspan x="86" dy="0">Market and customer planning, positioning, channels,</tspan><tspan x="86" dy="29">launch readiness, funnel and revenue scenarios.</tspan></text><rect x="818" y="466" width="728" height="260" rx="19" fill="url(#card)" stroke="#e0a06b" stroke-opacity=".58" stroke-width="1.55"/>
+  <rect x="819" y="484" width="5" height="224" rx="2" fill="#e0a06b"/>
+  <text x="850" y="511" fill="#e0a06b" font-size="14" letter-spacing="2.2" font-family="Inter,Arial">PROJECT 04</text>
+  <text x="850" y="551" fill="#eff5fb" font-size="24" font-weight="700" font-family="Inter,Arial"><tspan x="850" dy="0">Product Pricing Optimization Simulator</tspan></text>
+  <text x="850" y="599" fill="#c4d3df" font-size="20" font-family="Inter,Arial"><tspan x="850" dy="0">Scenario-based pricing, demand, revenue, margin, churn and</tspan><tspan x="850" dy="29">unit-economics analysis.</tspan></text><rect x="54" y="752" width="728" height="260" rx="19" fill="url(#card)" stroke="#38d6df" stroke-opacity=".58" stroke-width="1.55"/>
+  <rect x="55" y="770" width="5" height="224" rx="2" fill="#38d6df"/>
+  <text x="86" y="797" fill="#38d6df" font-size="14" letter-spacing="2.2" font-family="Inter,Arial">PROJECT 05</text>
+  <text x="86" y="837" fill="#eff5fb" font-size="24" font-weight="700" font-family="Inter,Arial"><tspan x="86" dy="0">AI-Powered Product Feature Prioritization</tspan><tspan x="86" dy="30">Framework</tspan></text>
+  <text x="86" y="915" fill="#c4d3df" font-size="20" font-family="Inter,Arial"><tspan x="86" dy="0">Product backlog prioritization using RICE, MoSCoW, Kano,</tspan><tspan x="86" dy="29">weighted scoring and human-reviewed AI assistance.</tspan></text><text x="58" y="1026" fill="#84a2b8" font-size="14" letter-spacing="2" font-family="Inter,Arial">REPOSITORY AND LIVE DEMO LINKS ARE LISTED BELOW</text></svg>
