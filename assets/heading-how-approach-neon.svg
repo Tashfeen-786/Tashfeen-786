@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16000" height="1040" viewBox="0 0 1600 104">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset=".54" stop-color="#0c1b2c"/><stop offset="1" stop-color="#080f1b"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#25d7e1"/><stop offset=".55" stop-color="#6be7eb"/><stop offset="1" stop-color="#1689ac"/></linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#bd754c"/><stop offset=".52" stop-color="#f0bb83"/><stop offset="1" stop-color="#df9462"/></linearGradient>
+    <radialGradient id="glowC" cx="10%" cy="50%" r="85%"><stop stop-color="#24d6e1" stop-opacity=".24"/><stop offset="1" stop-color="#24d6e1" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowA" cx="90%" cy="50%" r="85%"><stop stop-color="#e3a06b" stop-opacity=".17"/><stop offset="1" stop-color="#e3a06b" stop-opacity="0"/></radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="11"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="1600" height="104" rx="16" fill="url(#bg)"/>
+  <rect width="1600" height="104" rx="16" fill="url(#glowC)"/>
+  <rect width="1600" height="104" rx="16" fill="url(#glowA)"/>
+  <path d="M18 16V88M1582 16V88" stroke="#e6a16d" stroke-opacity=".5" stroke-width="2"/>
+  <path d="M44 86H1556" stroke="url(#copper)" stroke-opacity=".55" stroke-width="1.5"/>
+  <path d="M44 86H596" stroke="url(#copper)" stroke-width="3"/>
+  <circle cx="1536" cy="31" r="4" fill="#e6a16d"/>
+  <circle cx="1536" cy="31" r="14" fill="#e6a16d" opacity=".15" filter="url(#soft)"/>
+  <text x="52" y="31" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="4" fill="#7f9caf">METHODOLOGY</text>
+  <text x="50" y="70" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="750" letter-spacing=".7" fill="#f1f7fc">HOW I APPROACH PROJECTS</text>
+</svg>
