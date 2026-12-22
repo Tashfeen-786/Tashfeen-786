@@ -40,10 +40,10 @@ jobs:
             --input assets/profile-banner.svg \
             --output publish/profile-banner-live.gif
 
-      - name: Generate live GitHub activity and language statistics
+      - name: Generate 4K animated live GitHub activity panel
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python .github/scripts/create_github_activity.py
+        run: python .github/scripts/create_github_activity_live.py
 
       - name: Publish profile animations and live activity
         uses: crazy-max/ghaction-github-pages@v3.1.0
