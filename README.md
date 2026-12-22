@@ -4,7 +4,7 @@
 -->
 
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Mohammad Tashfeen — Personal Project Portfolio" width="100%" />
+  <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/output/profile-banner-live.gif" alt="Animated Mohammad Tashfeen — Personal Project Portfolio banner" width="100%" />
 </p>
 
 <p align="center">
@@ -155,7 +155,7 @@ The projects below link to their individual repositories. Where a live demonstra
 ## Live Contribution Animation
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/output/profile-live-visual.gif" alt="Cinematic animated GitHub contribution grid with live motion treatment" width="100%" />
+  <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/output/github-contribution-snake.gif" alt="Original animated GitHub contribution snake" width="100%" />
 </p>
 
 <sub>The animation is generated from the public GitHub contribution grid and refreshes daily through this repository's GitHub Actions workflow.</sub>
