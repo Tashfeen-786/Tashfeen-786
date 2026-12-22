@@ -7,6 +7,12 @@
   <img src="assets/profile-banner.svg" alt="Mohammad Tashfeen — Personal Project Portfolio" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38D6C3&center=true&vCenter=true&width=950&height=55&lines=Building+across+AI+and+Machine+Learning;Exploring+Data+Science+and+Analytics;Developing+Defensive+Cybersecurity+Tools;Designing+Product+and+Business+Solutions;Creating+Software+and+Blockchain+Projects" alt="Animated typewriter introducing project areas" />
+  </a>
+</p>
+
 <h1 align="center">Hello, I'm Mohammad Tashfeen 👋</h1>
 
 <p align="center">
@@ -145,6 +151,14 @@ The projects below link to their individual repositories. Where a live demonstra
 - **Clear communication:** document setup, features, methodology and results.
 - **Responsible use:** distinguish synthetic/demo data from real-world evidence and document limitations.
 - **Continuous improvement:** refine projects and expand this portfolio as I explore additional domains.
+
+## Live Contribution Animation
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/output/github-contribution-snake.gif" alt="Animated GitHub contribution grid showing recent activity" width="100%" />
+</p>
+
+<sub>The animation is generated from the public GitHub contribution grid and refreshes daily through this repository's GitHub Actions workflow.</sub>
 
 ## GitHub Activity
 
