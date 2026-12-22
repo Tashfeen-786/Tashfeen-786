@@ -188,12 +188,14 @@
 <p align="center"><img src="assets/neon-divider.svg" width="100%" alt="Teal and copper neon divider"/></p>
 
 <a id="connect"></a>
-<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/heading-connect-neon.svg" alt="Connect neon section heading" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/heading-connect-neon.svg" alt="Connect — professional links" width="100%" /></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohammad-tashfeen-113603456/"><img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0B1523?style=for-the-badge&logo=linkedin&logoColor=4DB8FF" alt="LinkedIn"/></a>
-  <a href="https://www.instagram.com/mohammed1437220/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-0B1523?style=for-the-badge&logo=instagram&logoColor=E7A36E" alt="Instagram"/></a>
-  <a href="https://github.com/Tashfeen-786"><img src="https://img.shields.io/badge/GITHUB-MORE_PROJECTS-0B1523?style=for-the-badge&logo=github&logoColor=38D6C3" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/mohammad-tashfeen-113603456/"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-linkedin-neon.svg" alt="Connect on LinkedIn" height="58" /></a>
+  &nbsp;
+  <a href="https://www.instagram.com/mohammed1437220/"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-instagram-neon.svg" alt="Follow on Instagram" height="58" /></a>
+  &nbsp;
+  <a href="https://github.com/Tashfeen-786"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-github-neon.svg" alt="Explore GitHub repositories" height="58" /></a>
 </p>
 
-<p align="center"><sub>Thanks for visiting. This portfolio will continue to grow as I build and publish work across more areas of technology and business.</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-footer-neon.svg" alt="Thank you for visiting the multidisciplinary portfolio" width="100%" /></p>
