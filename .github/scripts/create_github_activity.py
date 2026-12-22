@@ -29,9 +29,9 @@ def api(path: str) -> dict | list:
         return json.loads(response.read().decode("utf-8"))
 
 
-def search_count(query: str) -> int:
+def search_count(query: str, endpoint: str = "issues") -> int:
     encoded = urllib.parse.quote(query, safe=":")
-    result = api(f"/search/issues?q={encoded}&per_page=1")
+    result = api(f"/search/{endpoint}?q={encoded}&per_page=1")
     return int(result.get("total_count", 0))
 
 
@@ -109,7 +109,11 @@ def main() -> None:
         f"author:{USER} is:issue",
     ]
     with ThreadPoolExecutor(max_workers=3) as pool:
-        counts = list(pool.map(search_count, queries))
+        counts = [
+            pool.submit(search_count, queries[0], "commits").result(),
+            pool.submit(search_count, queries[1], "issues").result(),
+            pool.submit(search_count, queries[2], "issues").result(),
+        ]
         language_maps = list(pool.map(language_bytes, repos))
 
     language_totals: dict[str, int] = {}
