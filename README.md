@@ -190,12 +190,14 @@
 <a id="connect"></a>
 <p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/heading-connect-neon.svg" alt="Connect — professional links" width="100%" /></p>
 
+<p align="center">Connect with me across professional networking, project updates, and open-source work.</p>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohammad-tashfeen-113603456/"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-linkedin-neon.svg" alt="Connect on LinkedIn" height="58" /></a>
-  &nbsp;
-  <a href="https://www.instagram.com/mohammed1437220/"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-instagram-neon.svg" alt="Follow on Instagram" height="58" /></a>
-  &nbsp;
-  <a href="https://github.com/Tashfeen-786"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-github-neon.svg" alt="Explore GitHub repositories" height="58" /></a>
+  <a href="https://www.linkedin.com/in/mohammad-tashfeen-113603456/"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-linkedin-neon.svg" alt="Connect on LinkedIn" width="240" height="48" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.instagram.com/mohammed1437220/"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-instagram-neon.svg" alt="Follow on Instagram" width="240" height="48" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Tashfeen-786"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-github-neon.svg" alt="Explore GitHub repositories" width="240" height="48" /></a>
 </p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/connect-footer-neon.svg" alt="Thank you for visiting the multidisciplinary portfolio" width="100%" /></p>
