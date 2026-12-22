@@ -13,7 +13,7 @@
   </a>
 </p>
 
-<h1 align="center">MOHAMMAD TASHFEEN</h1>
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/profile-name-heading-neon.svg" alt="Mohammad Tashfeen neon identity heading" width="100%" /></p>
 
 <p align="center">
   <strong>Technology · Data · Product · Software Portfolio</strong><br/>
@@ -27,92 +27,82 @@
 </p>
 
 <p align="center">
-  <a href="#about">ABOUT</a> &nbsp;·&nbsp;
-  <a href="#areas-of-work">AREAS OF WORK</a> &nbsp;·&nbsp;
-  <a href="#selected-projects">PROJECTS</a> &nbsp;·&nbsp;
-  <a href="#technology-stack">TECH STACK</a> &nbsp;·&nbsp;
-  <a href="#github-activity">GITHUB ACTIVITY</a> &nbsp;·&nbsp;
-  <a href="#connect">CONTACT</a>
+  <a href="#about"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/nav-about-neon.svg" alt="About" height="34" /></a>
+  <a href="#areas-of-work"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/nav-areas-neon.svg" alt="Areas of Work" height="34" /></a>
+  <a href="#selected-projects"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/nav-projects-neon.svg" alt="Projects" height="34" /></a>
+  <a href="#technology-stack"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/nav-tech-neon.svg" alt="Tech Stack" height="34" /></a>
+  <a href="#github-activity"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/nav-activity-neon.svg" alt="GitHub Activity" height="34" /></a>
+  <a href="#connect"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/nav-contact-neon.svg" alt="Contact" height="34" /></a>
 </p>
 
 <p align="center"><img src="assets/neon-divider.svg" width="100%" alt="Teal and copper neon divider"/></p>
 
-## About
+<a id="about"></a>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/about-glow-panel.svg" alt="About panel with practical portfolio introduction, dark navy background and teal and copper neon glow." width="100%" /></p>
 
-## Areas of Work
+<a id="areas-of-work"></a>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/areas-of-work-glow.svg" alt="Six glowing areas-of-work cards covering AI, data science, cybersecurity, product analytics, software and blockchain." width="100%" /></p>
 
-## Selected Projects
-
-Explore the project categories below. Each project links to its individual repository; live demonstrations are linked where available. Some free hosted demos may need a short wake-up period after inactivity.
-
-### AI & Applied Machine Learning
+<a id="selected-projects"></a>
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/selected-projects-intro-neon.svg" alt="Selected Projects title and professional description in a framed neon panel." width="100%" /></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/projects-ai-glow.svg" alt="AI &amp; Applied Machine Learning project cards with dark navy panels and teal/copper neon glow." width="100%" /></p>
 
-**AI-Based Autonomous Navigation System** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/AI-Based-Autonomous-Navigation-System) &nbsp;·&nbsp; [Live demo ↗](https://ai-based-autonomous-navigation-system-jt5v.onrender.com)
+<p><a href="https://github.com/Tashfeen-786/AI-Based-Autonomous-Navigation-System"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open AI-Based Autonomous Navigation System repository" height="34" /></a> &nbsp; <a href="https://ai-based-autonomous-navigation-system-jt5v.onrender.com"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-live-demo-neon.svg" alt="Open AI-Based Autonomous Navigation System live demo" height="34" /></a></p>
 
-**AI-Powered Energy Consumption Forecasting** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/AI-Powered-Energy-Consumption-Forecasting) &nbsp;·&nbsp; [Live demo ↗](https://ai-powered-energy-consumption-forecasting-bgvm.onrender.com)
+<p><a href="https://github.com/Tashfeen-786/AI-Powered-Energy-Consumption-Forecasting"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open AI-Powered Energy Consumption Forecasting repository" height="34" /></a> &nbsp; <a href="https://ai-powered-energy-consumption-forecasting-bgvm.onrender.com"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-live-demo-neon.svg" alt="Open AI-Powered Energy Consumption Forecasting live demo" height="34" /></a></p>
 
-**AI-Powered Medical Image Analysis** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/AI-Powered-Medical-Image-Analysis) &nbsp;·&nbsp; [Live demo ↗](https://ai-powered-medical-image-analysis-vt5n.onrender.com)
+<p><a href="https://github.com/Tashfeen-786/AI-Powered-Medical-Image-Analysis"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open AI-Powered Medical Image Analysis repository" height="34" /></a> &nbsp; <a href="https://ai-powered-medical-image-analysis-vt5n.onrender.com"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-live-demo-neon.svg" alt="Open AI-Powered Medical Image Analysis live demo" height="34" /></a></p>
 
-**AI-Powered Predictive Maintenance for IoT Devices** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/AI-Powered-Predictive-Maintenance-for-IoT-Devices) &nbsp;·&nbsp; [Live demo ↗](https://ai-powered-predictive-maintenance-for.onrender.com)
-
-### Data Science & Analytics
+<p><a href="https://github.com/Tashfeen-786/AI-Powered-Predictive-Maintenance-for-IoT-Devices"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open AI-Powered Predictive Maintenance for IoT Devices repository" height="34" /></a> &nbsp; <a href="https://ai-powered-predictive-maintenance-for.onrender.com"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-live-demo-neon.svg" alt="Open AI-Powered Predictive Maintenance for IoT Devices live demo" height="34" /></a></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/projects-data-glow.svg" alt="Data Science &amp; Analytics project cards with dark navy panels and teal/copper neon glow." width="100%" /></p>
 
-**Retail Sales Forecasting & Inventory Optimization** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Retail-Sales-Forecasting-Inventory-Optimization) &nbsp;·&nbsp; [Live demo ↗](https://retail-sales-forecasting-inventory-dwhq.onrender.com)
+<p><a href="https://github.com/Tashfeen-786/Retail-Sales-Forecasting-Inventory-Optimization"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open Retail Sales Forecasting &amp; Inventory Optimization repository" height="34" /></a> &nbsp; <a href="https://retail-sales-forecasting-inventory-dwhq.onrender.com"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-live-demo-neon.svg" alt="Open Retail Sales Forecasting &amp; Inventory Optimization live demo" height="34" /></a></p>
 
-**Climate Trend Analyzer** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Climate-Trend-Analyzer) &nbsp;·&nbsp; [Live demo ↗](https://climate-trend-analyzer-nitz.onrender.com)
+<p><a href="https://github.com/Tashfeen-786/Climate-Trend-Analyzer"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open Climate Trend Analyzer repository" height="34" /></a> &nbsp; <a href="https://climate-trend-analyzer-nitz.onrender.com"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-live-demo-neon.svg" alt="Open Climate Trend Analyzer live demo" height="34" /></a></p>
 
-**Employee Performance Predictor** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Employee-Performance-Predictor) &nbsp;·&nbsp; [Live demo ↗](https://employee-performance-predictor-uleh.onrender.com)
+<p><a href="https://github.com/Tashfeen-786/Employee-Performance-Predictor"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open Employee Performance Predictor repository" height="34" /></a> &nbsp; <a href="https://employee-performance-predictor-uleh.onrender.com"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-live-demo-neon.svg" alt="Open Employee Performance Predictor live demo" height="34" /></a></p>
 
-**Expense Tracker App** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Expense-Tracker-App) &nbsp;·&nbsp; [Live demo ↗](https://expense-tracker-app-0te8.onrender.com)
+<p><a href="https://github.com/Tashfeen-786/Expense-Tracker-App"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open Expense Tracker App repository" height="34" /></a> &nbsp; <a href="https://expense-tracker-app-0te8.onrender.com"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-live-demo-neon.svg" alt="Open Expense Tracker App live demo" height="34" /></a></p>
 
-**Poll Results Visualizer** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Poll-Results-Visualizer) &nbsp;·&nbsp; [Live demo ↗](https://poll-results-visualizer-dtwz.onrender.com)
-
-### Cybersecurity & Privacy
+<p><a href="https://github.com/Tashfeen-786/Poll-Results-Visualizer"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open Poll Results Visualizer repository" height="34" /></a> &nbsp; <a href="https://poll-results-visualizer-dtwz.onrender.com"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-live-demo-neon.svg" alt="Open Poll Results Visualizer live demo" height="34" /></a></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/projects-cyber-glow.svg" alt="Cybersecurity &amp; Privacy project cards with dark navy panels and teal/copper neon glow." width="100%" /></p>
 
-**AI-Powered Cybersecurity Threat Detection** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/AI-Powered-Cybersecurity-Threat-Detection) &nbsp;·&nbsp; [Live demo ↗](https://ai-powered-cybersecurity-threat-detection-ikpn.onrender.com)
+<p><a href="https://github.com/Tashfeen-786/AI-Powered-Cybersecurity-Threat-Detection"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open AI-Powered Cybersecurity Threat Detection repository" height="34" /></a> &nbsp; <a href="https://ai-powered-cybersecurity-threat-detection-ikpn.onrender.com"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-live-demo-neon.svg" alt="Open AI-Powered Cybersecurity Threat Detection live demo" height="34" /></a></p>
 
-**Network Intrusion Detection System Simulation** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Network-Intrusion-Detection-System-Simulation)
+<p><a href="https://github.com/Tashfeen-786/Network-Intrusion-Detection-System-Simulation"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open Network Intrusion Detection System Simulation repository" height="34" /></a></p>
 
-**Phishing Email Detection & Awareness Dashboard** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Phishing-Email-Detection-Awareness-Dashboard)
+<p><a href="https://github.com/Tashfeen-786/Phishing-Email-Detection-Awareness-Dashboard"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open Phishing Email Detection &amp; Awareness Dashboard repository" height="34" /></a></p>
 
-**Cybersecurity Awareness & Threat Intelligence Dashboard** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Cybersecurity-Awareness-Threat-Intelligence-Dashboard)
+<p><a href="https://github.com/Tashfeen-786/Cybersecurity-Awareness-Threat-Intelligence-Dashboard"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open Cybersecurity Awareness &amp; Threat Intelligence Dashboard repository" height="34" /></a></p>
 
-**Password Strength Analyzer & Security Suggestion Tool** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Password-Strength-Analyzer-Security-Tool)
+<p><a href="https://github.com/Tashfeen-786/Password-Strength-Analyzer-Security-Tool"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open Password Strength Analyzer &amp; Security Suggestion Tool repository" height="34" /></a></p>
 
-**Social Media Privacy Risk Assessment Framework** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Social-Media-Privacy-Risk-Assessment)
-
-### Product, Business & Strategy Analytics
+<p><a href="https://github.com/Tashfeen-786/Social-Media-Privacy-Risk-Assessment"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open Social Media Privacy Risk Assessment Framework repository" height="34" /></a></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/projects-product-glow.svg" alt="Product, Business &amp; Strategy Analytics project cards with dark navy panels and teal/copper neon glow." width="100%" /></p>
 
-**Customer Feedback & Product Roadmap Alignment Dashboard** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/customer-feedback-roadmap-dashboard)
+<p><a href="https://github.com/Tashfeen-786/customer-feedback-roadmap-dashboard"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open Customer Feedback &amp; Product Roadmap Alignment Dashboard repository" height="34" /></a></p>
 
-**Competitive Product Benchmarking & Gap Analysis Tool** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/competitive-product-benchmarking)
+<p><a href="https://github.com/Tashfeen-786/competitive-product-benchmarking"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open Competitive Product Benchmarking &amp; Gap Analysis Tool repository" height="34" /></a></p>
 
-**Go-To-Market Strategy Planner** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/go-to-market-strategy-planner)
+<p><a href="https://github.com/Tashfeen-786/go-to-market-strategy-planner"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open Go-To-Market Strategy Planner repository" height="34" /></a></p>
 
-**Product Pricing Optimization Simulator** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/product-pricing-optimization-simulator)
+<p><a href="https://github.com/Tashfeen-786/product-pricing-optimization-simulator"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open Product Pricing Optimization Simulator repository" height="34" /></a></p>
 
-**AI-Powered Product Feature Prioritization Framework** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/ai-product-feature-prioritization)
-
-### Blockchain & Smart Contracts
+<p><a href="https://github.com/Tashfeen-786/ai-product-feature-prioritization"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open AI-Powered Product Feature Prioritization Framework repository" height="34" /></a></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/projects-blockchain-glow.svg" alt="Blockchain &amp; Smart Contracts project cards with dark navy panels and teal/copper neon glow." width="100%" /></p>
 
-**Smart Contract-Based Freelance Payment Escrow** &nbsp;·&nbsp; [Repository ↗](https://github.com/Tashfeen-786/Smart-Contract-Freelance-Escrow)
+<p><a href="https://github.com/Tashfeen-786/Smart-Contract-Freelance-Escrow"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/link-repository-neon.svg" alt="Open Smart Contract-Based Freelance Payment Escrow repository" height="34" /></a></p>
 
 
-## Technology Stack
+<a id="technology-stack"></a>
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/heading-technology-stack-neon.svg" alt="Technology Stack neon section heading" width="100%" /></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -139,7 +129,8 @@ Explore the project categories below. Each project links to its individual repos
 
 <p align="center"><img src="assets/neon-divider.svg" width="100%" alt="Teal and copper neon divider"/></p>
 
-## How I Approach Projects
+<a id="how-i-approach-projects"></a>
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/heading-how-approach-neon.svg" alt="How I Approach Projects neon section heading" width="100%" /></p>
 
 <table>
   <tbody>
@@ -156,14 +147,16 @@ Explore the project categories below. Each project links to its individual repos
 
 <p align="center"><img src="assets/neon-divider.svg" width="100%" alt="Teal and copper neon divider"/></p>
 
-## Live Contribution Animation
+<a id="live-contribution-animation"></a>
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/heading-live-contribution-neon.svg" alt="Live Contribution Animation neon section heading" width="100%" /></p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/output/github-contribution-snake.gif" alt="Original-speed animated GitHub contribution snake" width="100%" />
 </p>
 <p align="center"><sub>Generated from the public GitHub contribution grid and refreshed automatically by GitHub Actions.</sub></p>
 
-## GitHub Activity
+<a id="github-activity"></a>
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/heading-github-activity-neon.svg" alt="GitHub Activity neon section heading" width="100%" /></p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/output/github-activity-live.gif" alt="High-resolution animated live GitHub activity dashboard and language statistics" width="100%" />
@@ -173,7 +166,8 @@ Explore the project categories below. Each project links to its individual repos
 
 <p align="center"><img src="assets/neon-divider.svg" width="100%" alt="Teal and copper neon divider"/></p>
 
-## Connect
+<a id="connect"></a>
+<p align="center"><img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/main/assets/heading-connect-neon.svg" alt="Connect neon section heading" width="100%" /></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohammad-tashfeen-113603456/"><img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0B1523?style=for-the-badge&logo=linkedin&logoColor=4DB8FF" alt="LinkedIn"/></a>
