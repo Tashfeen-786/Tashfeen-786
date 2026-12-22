@@ -8,7 +8,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 
 USER = "Tashfeen-786"
 API = "https://api.github.com"
@@ -137,16 +137,15 @@ def glow_dot(layer: Image.Image, x: float, y: float, color: tuple[int, int, int]
 
 def draw_base(data: dict) -> Image.Image:
     image = Image.new("RGB", (W, H))
-    pixels = image.load()
+    gradient = ImageDraw.Draw(image)
     for y in range(H):
         t = y / max(1, H - 1)
-        c = (
+        color = (
             int(BG[0] + 4*t),
             int(BG[1] + 9*t),
             int(BG[2] + 13*t),
         )
-        for x in range(W):
-            pixels[x, y] = c
+        gradient.line((0, y, W, y), fill=color)
 
     canvas = image.convert("RGBA")
     draw = ImageDraw.Draw(canvas)
@@ -317,5 +316,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    from PIL import ImageChops
     main()
