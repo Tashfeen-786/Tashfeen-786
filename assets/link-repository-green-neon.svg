@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="240" viewBox="0 0 360 60" role="img" aria-label="Open repository">
+<defs>
+ <linearGradient id="greenEdge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#20ef93"/><stop offset=".5" stop-color="#85ffbe"/><stop offset="1" stop-color="#21c878"/></linearGradient>
+ <linearGradient id="greenFill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#103326"/><stop offset="1" stop-color="#081b18"/></linearGradient>
+ <filter id="g"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<rect x="3" y="3" width="354" height="54" rx="13" fill="#24ef93" opacity=".13" filter="url(#g)"/>
+<rect x="2" y="2" width="356" height="56" rx="12" fill="url(#greenFill)" stroke="url(#greenEdge)" stroke-width="1.7"/>
+<rect x="4" y="4" width="352" height="52" rx="10" fill="none" stroke="#91ffc2" stroke-opacity=".12"/>
+<path d="M15 46H345" stroke="#38e69d" stroke-opacity=".55" stroke-width="1"/>
+<circle cx="31" cy="29" r="15" fill="#26e68c" opacity=".12" filter="url(#g)"/>
+<path d="M23 20L31 16L39 20V34L31 40L23 34Z" fill="none" stroke="#74ffb5" stroke-width="2" stroke-linejoin="round"/>
+<path d="M23 20L31 25L39 20M31 25V40M27 28H29M33 28H35" fill="none" stroke="#74ffb5" stroke-width="1.5" stroke-linecap="round"/>
+<text x="58" y="35" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="1.25" fill="#ddffec">OPEN REPOSITORY</text>
+<path d="M326 29H340M334 23L340 29L334 35" fill="none" stroke="#7dffbd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
