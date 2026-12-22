@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="176" viewBox="0 0 260 44">
+ <defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#d88d5b"/><stop offset="1" stop-color="#f2c28e"/></linearGradient><filter id="g"><feGaussianBlur stdDeviation="2.3"/></filter></defs>
+ <rect x="1" y="1" width="258" height="42" rx="10" fill="#101822" stroke="url(#edge)" stroke-width="1.5"/>
+ <rect x="2" y="2" width="256" height="40" rx="9" fill="#e3a16c" opacity=".055"/>
+ <path d="M13 33H247" stroke="url(#edge)" stroke-opacity=".55"/>
+ <circle cx="28" cy="21" r="11" fill="#e4a16b" opacity=".15" filter="url(#g)"/>
+ <rect x="21" y="14" width="14" height="12" rx="2" fill="none" stroke="#efb57d" stroke-width="1.7"/>
+ <path d="M24 29H32M28 26V29" stroke="#efb57d" stroke-width="1.5" stroke-linecap="round"/>
+ <text x="48" y="27" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="800" letter-spacing="1.4" fill="#fff2e7">LIVE DEMO</text>
+ <path d="M230 21H243M238 16L243 21L238 26" fill="none" stroke="#efb57d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+ </svg>
