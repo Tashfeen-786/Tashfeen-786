@@ -1,8 +1,8 @@
-name: Generate profile animations
+name: Generate profile animations and live activity
 
 on:
   schedule:
-    - cron: "17 0 * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -14,7 +14,7 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Checkout profile repository
         uses: actions/checkout@v4
@@ -34,13 +34,18 @@ jobs:
           mkdir -p publish
           cp dist/github-contribution-snake.gif publish/github-contribution-snake.gif
 
-      - name: Animate the existing portfolio banner
+      - name: Animate the existing portfolio banner in high resolution
         run: |
           python .github/scripts/create_live_banner.py \
             --input assets/profile-banner.svg \
             --output publish/profile-banner-live.gif
 
-      - name: Publish profile animations
+      - name: Generate live GitHub activity and language statistics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python .github/scripts/create_github_activity.py
+
+      - name: Publish profile animations and live activity
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
