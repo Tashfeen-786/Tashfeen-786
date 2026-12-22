@@ -1,21 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16000" height="1040" viewBox="0 0 1600 104">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset=".54" stop-color="#0c1b2c"/><stop offset="1" stop-color="#080f1b"/></linearGradient>
-    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#25d7e1"/><stop offset=".55" stop-color="#6be7eb"/><stop offset="1" stop-color="#1689ac"/></linearGradient>
-    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#bd754c"/><stop offset=".52" stop-color="#f0bb83"/><stop offset="1" stop-color="#df9462"/></linearGradient>
-    <radialGradient id="glowC" cx="10%" cy="50%" r="85%"><stop stop-color="#24d6e1" stop-opacity=".24"/><stop offset="1" stop-color="#24d6e1" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glowA" cx="90%" cy="50%" r="85%"><stop stop-color="#e3a06b" stop-opacity=".17"/><stop offset="1" stop-color="#e3a06b" stop-opacity="0"/></radialGradient>
-    <filter id="blur"><feGaussianBlur stdDeviation="11"/></filter>
-    <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
-  </defs>
-  <rect width="1600" height="104" rx="16" fill="url(#bg)"/>
-  <rect width="1600" height="104" rx="16" fill="url(#glowC)"/>
-  <rect width="1600" height="104" rx="16" fill="url(#glowA)"/>
-  <path d="M18 16V88M1582 16V88" stroke="#58b8f4" stroke-opacity=".5" stroke-width="2"/>
-  <path d="M44 86H1556" stroke="url(#cyan)" stroke-opacity=".55" stroke-width="1.5"/>
-  <path d="M44 86H244" stroke="url(#cyan)" stroke-width="3"/>
-  <circle cx="1536" cy="31" r="4" fill="#58b8f4"/>
-  <circle cx="1536" cy="31" r="14" fill="#58b8f4" opacity=".15" filter="url(#soft)"/>
-  <text x="52" y="31" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="4" fill="#7f9caf">PROFESSIONAL LINKS</text>
-  <text x="50" y="70" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="750" letter-spacing=".7" fill="#f1f7fc">CONNECT</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="16000" height="1200" viewBox="0 0 1600 120" role="img" aria-labelledby="title desc">
+<title id="title">Connect</title>
+<desc id="desc">Centered Connect heading in premium violet neon glow on a dark navy background.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#080d1c"/><stop offset=".52" stop-color="#11152a"/><stop offset="1" stop-color="#0b1020"/>
+  </linearGradient>
+  <linearGradient id="violet" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#a78bfa"/><stop offset=".5" stop-color="#e0c7ff"/><stop offset="1" stop-color="#9d83ff"/>
+  </linearGradient>
+  <radialGradient id="aura" cx="50%" cy="50%" r="58%">
+    <stop stop-color="#8b5cf6" stop-opacity=".25"/><stop offset=".65" stop-color="#6d4fe8" stop-opacity=".11"/><stop offset="1" stop-color="#6d4fe8" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="glow" x="-30%" y="-100%" width="160%" height="300%">
+    <feGaussianBlur stdDeviation="9"/>
+  </filter>
+  <filter id="soft" x="-30%" y="-100%" width="160%" height="300%">
+    <feGaussianBlur stdDeviation="3"/>
+  </filter>
+</defs>
+<rect width="1600" height="120" rx="18" fill="url(#bg)"/>
+<rect width="1600" height="120" rx="18" fill="url(#aura)"/>
+<rect x="2" y="2" width="1596" height="116" rx="16" fill="none" stroke="url(#violet)" stroke-opacity=".55" stroke-width="1.5"/>
+<path d="M80 91H1520" stroke="url(#violet)" stroke-opacity=".22" stroke-width="1.2"/>
+<path d="M565 91H1035" stroke="url(#violet)" stroke-width="2.5" filter="url(#glow)"/>
+<path d="M565 91H1035" stroke="url(#violet)" stroke-width="2"/>
+<path d="M80 22V98M1520 22V98" stroke="#b59cff" stroke-opacity=".3" stroke-width="1.6"/>
+<circle cx="800" cy="60" r="52" fill="#9b77ff" opacity=".13" filter="url(#glow)"/>
+<text x="800" y="73" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="52" font-weight="800" letter-spacing="7" fill="#f5f0ff">CONNECT</text>
+<text x="800" y="73" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="52" font-weight="800" letter-spacing="7" fill="url(#violet)" opacity=".42" filter="url(#soft)">CONNECT</text>
+<circle cx="118" cy="60" r="4" fill="#b99aff"/>
+<circle cx="1482" cy="60" r="4" fill="#b99aff"/>
 </svg>
