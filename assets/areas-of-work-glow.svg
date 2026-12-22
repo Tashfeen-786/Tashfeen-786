@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16000" height="11000" viewBox="0 0 1600 1100">
+ <defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06101d"/><stop offset=".54" stop-color="#0b1b2b"/><stop offset="1" stop-color="#08101c"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d6e2"/><stop offset=".58" stop-color="#6be5e7"/><stop offset="1" stop-color="#e8a16d"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c2234"/><stop offset=".55" stop-color="#0c1828"/><stop offset="1" stop-color="#121a29"/></linearGradient>
+<radialGradient id="cyan"><stop stop-color="#19d6e5" stop-opacity=".24"/><stop offset="1" stop-color="#19d6e5" stop-opacity="0"/></radialGradient>
+<radialGradient id="copper"><stop stop-color="#e49b66" stop-opacity=".19"/><stop offset="1" stop-color="#e49b66" stop-opacity="0"/></radialGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="12"/></filter><filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+</defs><rect width="1600" height="1100" rx="24" fill="url(#bg)"/>
+ <ellipse cx="130" cy="90" rx="430" ry="260" fill="url(#cyan)" filter="url(#glow)"/>
+ <ellipse cx="1510" cy="1050" rx="380" ry="280" fill="url(#copper)" filter="url(#glow)"/>
+ <path d="M0 34H1600M0 1075H1600" stroke="url(#edge)" stroke-opacity=".35" stroke-width="1.5"/>
+ <path d="M22 0V1100M1578 0V1100" stroke="#42dce4" stroke-opacity=".12"/>
+ <circle cx="1542" cy="45" r="4" fill="#e5a06b"/><circle cx="1542" cy="45" r="13" fill="#e5a06b" opacity=".18" filter="url(#soft)"/>
+ <circle cx="55" cy="1055" r="4" fill="#35d7e1"/><circle cx="55" cy="1055" r="13" fill="#35d7e1" opacity=".16" filter="url(#soft)"/><text x="62" y="76" fill="#49dce4" font-size="18" letter-spacing="5" font-family="Inter,Arial">CAPABILITIES / DISCIPLINES</text>
+ <text x="60" y="145" fill="#f2f7fc" font-size="52" font-weight="750" font-family="Inter,Arial">AREAS OF WORK</text>
+ <rect x="62" y="168" width="300" height="5" rx="2.5" fill="url(#edge)"/><rect x="54" y="205" width="728" height="260" rx="20" fill="url(#card)" stroke="#38d6df" stroke-opacity=".55" stroke-width="1.6"/>
+  <rect x="55" y="223" width="5" height="224" rx="2.5" fill="#38d6df"/>
+  <text x="86" y="277" fill="#38d6df" font-size="37" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif">🤖</text>
+  <text x="147" y="274" fill="#eff5fb" font-size="26" font-weight="700" font-family="Inter,Arial">AI &amp; Applied Machine Learning</text>
+  <text x="88" y="335" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" fill="#c4d3df" font-weight="400"><tspan x="88" dy="0">Predictive models, computer vision, forecasting,</tspan><tspan x="88" dy="34">autonomous-navigation simulations and intelligent</tspan><tspan x="88" dy="34">monitoring workflows.</tspan></text><rect x="818" y="205" width="728" height="260" rx="20" fill="url(#card)" stroke="#dfa06c" stroke-opacity=".55" stroke-width="1.6"/>
+  <rect x="819" y="223" width="5" height="224" rx="2.5" fill="#dfa06c"/>
+  <text x="850" y="277" fill="#dfa06c" font-size="37" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif">📊</text>
+  <text x="911" y="274" fill="#eff5fb" font-size="26" font-weight="700" font-family="Inter,Arial">Data Science &amp; Analytics</text>
+  <text x="852" y="335" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" fill="#c4d3df" font-weight="400"><tspan x="852" dy="0">Data preparation, exploratory analysis, statistical</tspan><tspan x="852" dy="34">methods, forecasting, dashboards and reporting.</tspan></text><rect x="54" y="497" width="728" height="260" rx="20" fill="url(#card)" stroke="#38d6df" stroke-opacity=".55" stroke-width="1.6"/>
+  <rect x="55" y="515" width="5" height="224" rx="2.5" fill="#38d6df"/>
+  <text x="86" y="569" fill="#38d6df" font-size="37" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif">🛡️</text>
+  <text x="147" y="566" fill="#eff5fb" font-size="26" font-weight="700" font-family="Inter,Arial">Cybersecurity &amp; Privacy</text>
+  <text x="88" y="627" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" fill="#c4d3df" font-weight="400"><tspan x="88" dy="0">Defensive security tools, threat analysis, intrusion</tspan><tspan x="88" dy="34">detection simulations, phishing awareness and privacy</tspan><tspan x="88" dy="34">risk assessment.</tspan></text><rect x="818" y="497" width="728" height="260" rx="20" fill="url(#card)" stroke="#dfa06c" stroke-opacity=".55" stroke-width="1.6"/>
+  <rect x="819" y="515" width="5" height="224" rx="2.5" fill="#dfa06c"/>
+  <text x="850" y="569" fill="#dfa06c" font-size="37" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif">💡</text>
+  <text x="911" y="566" fill="#eff5fb" font-size="26" font-weight="700" font-family="Inter,Arial">Product &amp; Business Analytics</text>
+  <text x="852" y="627" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" fill="#c4d3df" font-weight="400"><tspan x="852" dy="0">Customer feedback, competitive research, product</tspan><tspan x="852" dy="34">prioritization, pricing simulations, go-to-market</tspan><tspan x="852" dy="34">planning and roadmaps.</tspan></text><rect x="54" y="789" width="728" height="260" rx="20" fill="url(#card)" stroke="#38d6df" stroke-opacity=".55" stroke-width="1.6"/>
+  <rect x="55" y="807" width="5" height="224" rx="2.5" fill="#38d6df"/>
+  <text x="86" y="861" fill="#38d6df" font-size="37" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif">💻</text>
+  <text x="147" y="858" fill="#eff5fb" font-size="26" font-weight="700" font-family="Inter,Arial">Software &amp; Web Applications</text>
+  <text x="88" y="919" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" fill="#c4d3df" font-weight="400"><tspan x="88" dy="0">Interactive applications, dashboards, APIs, data-backed</tspan><tspan x="88" dy="34">workflows and full-stack project prototypes.</tspan></text><rect x="818" y="789" width="728" height="260" rx="20" fill="url(#card)" stroke="#dfa06c" stroke-opacity=".55" stroke-width="1.6"/>
+  <rect x="819" y="807" width="5" height="224" rx="2.5" fill="#dfa06c"/>
+  <text x="850" y="861" fill="#dfa06c" font-size="37" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif">🔗</text>
+  <text x="911" y="858" fill="#eff5fb" font-size="26" font-weight="700" font-family="Inter,Arial">Blockchain &amp; Smart Contracts</text>
+  <text x="852" y="919" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" fill="#c4d3df" font-weight="400"><tspan x="852" dy="0">Educational smart-contract workflows and decentralized</tspan><tspan x="852" dy="34">escrow concepts.</tspan></text><text x="62" y="1072" fill="#84a2b8" font-size="15" letter-spacing="3" font-family="Inter,Arial">SIX FIELDS  •  ONE GROWING PORTFOLIO</text></svg>
