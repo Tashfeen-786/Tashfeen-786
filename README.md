@@ -155,7 +155,7 @@ The projects below link to their individual repositories. Where a live demonstra
 ## Live Contribution Animation
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/output/github-contribution-snake.gif" alt="Animated GitHub contribution grid showing recent activity" width="100%" />
+  <img src="https://raw.githubusercontent.com/Tashfeen-786/Tashfeen-786/output/profile-live-visual.gif" alt="Cinematic animated GitHub contribution grid with live motion treatment" width="100%" />
 </p>
 
 <sub>The animation is generated from the public GitHub contribution grid and refreshes daily through this repository's GitHub Actions workflow.</sub>
